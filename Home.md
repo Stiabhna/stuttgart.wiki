@@ -1,4 +1,4 @@
-# Welcome to the stuttgart wiki!
+# Welcome to the Stuttgart wiki!
 
 This is an edit. Hi!
 **Goodbye**
