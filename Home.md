@@ -1,6 +1,6 @@
-Welcome to the stuttgart wiki!
+# Welcome to the stuttgart wiki!
 
 This is an edit. Hi!
-Goodbye
+**Goodbye**
 Now
 This is a new edit
