@@ -5,4 +5,4 @@ This is an edit. Hi!
 Now
 This is a new edit
 
-This is an example of > _markdown_.
+This is an example of _markdown_.
